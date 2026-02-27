@@ -6,7 +6,7 @@ azure-functions
 azure-storage-blob==12.23.0
 langchain==0.3.26
 langchain-community==0.3.26
-langchain-core==0.3.66
+langchain-core==1.2.11
 langchain-openai==0.3.24
 openai==1.90.0
 testcontainers==4.11.0
